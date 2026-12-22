@@ -258,6 +258,8 @@ h2 {
 
 .icon-links a[href*="gonzales"]:hover img,
 .icon-links a[href*="gonzales"]:focus img,
+.icon-links a[href="join/"]:hover img,
+.icon-links a[href="join/"]:focus img,
 .icon-links a[href*="lab"]:hover img,
 .icon-links a[href*="lab"]:focus img {
   filter: brightness(0) saturate(100%)
