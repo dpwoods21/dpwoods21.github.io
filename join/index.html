@@ -14,6 +14,10 @@
     .plain ol, .plain ul { padding-left: 1.4rem; }
     .plain li { margin: 0.5rem 0; }
     .plain pre { margin: 0.8rem 0; padding: 12px 14px; background: rgba(0,0,0,0.03); border: 1px solid var(--border); white-space: pre-wrap; font-size: 0.95rem; }
+    .req { margin: 0.8rem 0; max-width: 420px; }
+    .req label { display: block; margin: 0.6rem 0; }
+    .req input[type=text], .req input[type=email], .req textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 6px 8px; border: 1px solid var(--border); background: #fff; color: inherit; }
+    .req button { font: inherit; padding: 6px 14px; border: 1px solid #111; background: #fff; color: #111; cursor: pointer; }
   </style>
 </head>
 
@@ -38,10 +42,19 @@
     Open Tailscale and sign in with a Google, Microsoft, Apple or GitHub account you control. This creates your own free Tailscale network, which you need in order to accept the share in step 4. Remember which email you used.
   </li>
   <li>
-    Send me a message with the email from step 2 and the username you want (3 to 24 lowercase letters, numbers, dots, dashes or underscores). For example:
-    <pre>I installed Tailscale and signed in with: you@example.com
-Please share the media server with me.
-Username I would like: sam</pre>
+    Fill in the form below with the email from step 2, the username you want (3 to 24 lowercase letters, numbers, dots, dashes or underscores), and your name. It goes straight to me.
+    <form action="https://api.web3forms.com/submit" method="POST" class="req">
+      <input type="hidden" name="access_key" value="fa67948e-affc-4c53-b7dc-52ed86ff912f">
+      <input type="hidden" name="subject" value="Homelab access request">
+      <input type="hidden" name="from_name" value="Homelab request form">
+      <input type="hidden" name="redirect" value="https://dpwoods21.github.io/join/thanks/">
+      <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
+      <label>Your name<br><input type="text" name="name" required maxlength="80"></label>
+      <label>Email you used for Tailscale<br><input type="email" name="email" required maxlength="120"></label>
+      <label>Username you want<br><input type="text" name="username" required pattern="[a-z0-9._\-]{3,24}" maxlength="24" autocapitalize="none" autocomplete="off"></label>
+      <label>Anything else (optional)<br><textarea name="message" rows="3" maxlength="500"></textarea></label>
+      <button type="submit">Send request</button>
+    </form>
   </li>
   <li>
     I will share the server with you. Tailscale emails you an invite, or I send you a link. Open it while signed in to Tailscale and accept. The server then shows up as a device in your Tailscale app. You can reach only that server, not anything else of mine.
