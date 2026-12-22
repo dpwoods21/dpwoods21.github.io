@@ -74,6 +74,16 @@
   <li>Music: any Subsonic compatible app, for example Symfonium on Android or Amperfy on iPhone.</li>
 </ul>
 
+<h2>On a TV</h2>
+<p>Tailscale runs on some TVs and streaming boxes. Set up your phone first, then the TV.</p>
+<ul>
+  <li>Apple TV (tvOS 17 or newer): install Tailscale from the App Store. <a href="https://tailscale.com/docs/install/appletv" target="_blank" rel="noopener noreferrer">Instructions</a>. The TV needs its own sign-in, which you can do with an auth key from your Tailscale admin page, pasted using the Apple TV Remote app on your iPhone.</li>
+  <li>Android TV and Google TV: install the Tailscale app from the Google Play Store on the TV.</li>
+  <li>Fire TV: Tailscale is installed from a downloaded file on some models. <a href="https://tailscale.com/docs/install/amazon-fire" target="_blank" rel="noopener noreferrer">Instructions</a>.</li>
+  <li>Samsung, LG and Roku TVs cannot run Tailscale. Use a phone, a laptop, or one of the boxes above instead.</li>
+</ul>
+<p>Once Tailscale is connected on the TV, install the Jellyfin app there. If it asks for a server address and does not find the server on its own, enter the Movies and TV address from your approval email. It looks like <code>http://100.66.215.76:8096/jellyfin</code>.</p>
+
 <h2>If something does not work</h2>
 <ul>
   <li>An app cannot connect: open Tailscale and make sure it is switched on.</li>
